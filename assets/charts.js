@@ -47,7 +47,7 @@ function compareOption(labels,values){
  height:90+labels.length*67,
  legend:{left:0,top:0,textStyle:{color:muted},icon:'rect',itemWidth:9,itemHeight:9},
  grid:{top:34,left:small?63:120,right:44,bottom:24},
- yAxis:{type:'category',inverse:true,axisTick:{show:false},axisLine:{show:false},data:labels,axisLabel:{color:ink,fontSize:11,formatter:v=>small?v.replace(' Beschäftigte',''):v}},
+ yAxis:{type:'category',inverse:true,axisTick:{show:false},axisLine:{show:false},data:labels,axisLabel:{color:ink,fontSize:11,formatter:v=>small?v.replace(/ Beschäftigten?$/,''):v}},
  xAxis:{type:'value',min:0,max:100,interval:25,axisLabel:{color:muted,formatter:'{value}%',fontSize:10},splitLine:{lineStyle:{color:line}}},
  tooltip:{trigger:'axis',formatter:ps=>ps.map(p=>p.seriesName+'  '+pct(p.value)).join('\n')},
  series:['Deutschland','EU-27'].map((name,i)=>({type:'bar',name,barWidth:11,itemStyle:{color:i?other:blue},label:{show:true,position:'right',fontSize:11,color:ink,formatter:p=>pct(p.value)},data:values.map(v=>v[i])}))})
@@ -146,13 +146,13 @@ function sourceCharts({vercel,signals,anthropic}){
     series:[{type:'bar',barWidth:12,itemStyle:{color:blue},data:rows.map(r=>r[1]),label:{show:true,position:'right',fontSize:11,color:ink,formatter:p=>pct(p.value)}}]
    })}
  }
- function trend(sub,rows,names,note,daily=false){
+ function trend(sub,rows,names,note,daily=false,autoScale=false){
   return {sub,head:[daily?'Tag':'Monat',...names.map(n=>n+' (%)')],rows,html:'<small>'+note+'</small>',
    option:({ink,muted,line,small,palette})=>({
     height:daily?308:258,legend:{top:0,left:0,textStyle:{color:ink,fontSize:11},itemWidth:8,itemHeight:8,icon:'circle'},
-    grid:{top:daily&&small?60:41,left:38,right:20,bottom:32},
+    grid:{top:small&&names.length>2?78:41,left:38,right:20,bottom:32},
     xAxis:{type:'category',data:rows.map(r=>r[0]),boundaryGap:false,axisLine:{show:false},axisTick:{show:false},axisLabel:{color:muted,hideOverlap:true,showMaxLabel:true,fontSize:10,formatter:d=>daily?short(d):d.slice(5)+'/'+d.slice(2,4)}},
-    yAxis:{type:'value',min:0,max:daily||names.length===1?undefined:100,interval:daily||names.length===1?undefined:25,splitNumber:4,axisLabel:{color:muted,fontSize:10,formatter:'{value}%'},splitLine:{lineStyle:{color:line,type:'dashed'}}},
+    yAxis:{type:'value',min:0,max:daily||autoScale||names.length===1?undefined:100,interval:daily||autoScale||names.length===1?undefined:25,splitNumber:4,axisLabel:{color:muted,fontSize:10,formatter:'{value}%'},splitLine:{lineStyle:{color:line,type:'dashed'}}},
     tooltip:{trigger:'axis',formatter:ps=>(daily?date(ps[0].name):period(ps[0].name))+'\n'+ps.map(p=>p.seriesName+'  '+(typeof p.value==='number'?pct(p.value):'–')).join('\n')},
     series:names.map((name,j)=>({type:'line',name,data:rows.map(r=>r[j+1]),symbol:'circle',showSymbol:rows.length<32,symbolSize:5,lineStyle:{width:2},areaStyle:names.length===1?{opacity:.09}:undefined,emphasis:{focus:'series'}}))
    })}
@@ -172,6 +172,14 @@ function sourceCharts({vercel,signals,anthropic}){
    const rows=[...byDate.keys()].sort().slice(-[30,90,byDate.size][i]).map(d=>[d,...keys.map(k=>byDate.get(d).get(k)??null)])
    return trend(date(rows[0][0])+' – '+date(vercel.period),rows,keys.map(lab),'Vier führende Herausgeber am letzten Tag. Lücken bedeuten, dass der Anbieter nicht separat ausgewiesen ist.',true)
   })
+  const leaders=top('tokens').slice(0,5)
+  if(leaders.length)gateway('Anfragen, Tokens und Ausgaben im Vergleich',null,()=>{
+   const shares=metrics.map(m=>new Map(top(m).map(r=>[r.name,r.value])))
+   const rows=leaders.map(r=>[lab(r.name),...shares.map(series=>series.get(r.name)??null)])
+   return {sub:'Anteil am jeweiligen Tageswert auf Vercel am '+date(vercel.period),
+    head:['Herausgeber',...labels.map(n=>n+' (%)')],rows,option:groupedShares(rows,labels),
+    html:'<small>Die fünf Herausgeber mit den meisten Tokens bei Textmodellen. Die drei Anteile haben unterschiedliche Bezugsgrößen und lassen sich nicht addieren.</small>'}
+  })
  }
  const chat=panel('signals',5,'ChatGPT','OpenAI Signals','Chatterji et al., OpenAI Signals v3.0 (2026)','https://openai.com/signals/data-download/')
  if(signals?.rows?.length){
@@ -179,6 +187,13 @@ function sourceCharts({vercel,signals,anthropic}){
   const topics={'Practical Guidance':'Praktische Tipps','Seeking information':'Informationen','Self-expression':'Selbstausdruck','Technical help':'Technische Hilfe',Writing:'Schreiben',Multimedia:'Multimedia','Other/Unknown':'Sonstiges'}
   chat('Themen der Nachrichten',ms.slice().reverse().map(period),i=>bars('Weltweit, '+period(ms.at(-1-i)),signals.rows.filter(r=>r.date===ms.at(-1-i)&&r.metric==='topic').sort((a,b)=>b.value-a.value).map(r=>[topics[r.name]||r.name,r.value]),'Anteil der Nachrichten aus individuellen ChatGPT-Konten.'))
   chat('Berufliche Nutzung',null,()=>trend('Anteil der Nachrichten mit Arbeitsbezug',ms.map(m=>[m,signals.rows.find(r=>r.date===m&&r.metric==='work_related'&&r.name==='1')?.value??null]),['Arbeitsbezogen'],'Free, Go, Plus und Pro. Enterprise und Codex sind nicht enthalten.'))
+  const topicRows=signals.rows.filter(r=>r.metric==='topic'&&Number.isFinite(r.value))
+  const latest=topicRows.map(r=>r.date).sort().at(-1)
+  const keys=topicRows.filter(r=>r.date===latest&&r.name!=='Other/Unknown').sort((a,b)=>b.value-a.value).slice(0,3).map(r=>r.name)
+  if(keys.length&&ms.length>1)chat('Welche Themen prägen die Gespräche?',null,()=>{
+   const rows=ms.map(m=>[m,...keys.map(k=>topicRows.find(r=>r.date===m&&r.name===k)?.value??null)])
+   return trend('Anteil an den Nachrichten in individuellen ChatGPT-Konten weltweit',rows,keys.map(k=>topics[k]||k),'Die häufigsten Themen aus '+period(latest)+' im Monatsvergleich. Die Sammelkategorie „Sonstiges“ ist ausgeblendet.',false,true)
+  })
  }
  const claude=panel('anthropic',6,'Claude','Anthropic Economic Index','Anthropic Economic Index '+(anthropic?.period||'')+' '+(anthropic?.version||''),'https://huggingface.co/datasets/Anthropic/EconomicIndex',false)
  if(anthropic?.rows?.length){
@@ -241,4 +256,40 @@ function studioPanels(cards){
   chart(esc(s.title),esc(s.source),null,()=>({sub:[s.category,s.unit].filter(Boolean).join(' / '),...s,html:'<small>'+esc(s.description)+'</small>',option:studioOption(s)}))
   if(s.full)panel.querySelector('article:last-child').style.gridColumn='1/-1'
  }
+}
+
+// A missing observation must remain a gap, including in the CSV export.
+function annualChange(current,previous){
+ return Number.isFinite(current)&&Number.isFinite(previous)?Number((current-previous).toFixed(2)):null
+}
+function groupedShares(rows,names,change=false){
+ const format=v=>v==null?'–':(!change&&v>0&&v<.05?'<0,05 %':(change&&v>0?'+':'')+num(v,change?2:1)+(change?'':' %'))
+ return ({ink,muted,line,small})=>({
+  height:rows.length*(names.length*17+24)+100,
+  legend:{top:0,left:0,itemWidth:10,itemHeight:10,itemGap:12,textStyle:{color:ink,fontSize:11}},
+  grid:{top:small?60:40,bottom:28,left:small?81:154,right:small?14:60},
+  xAxis:{type:'value',splitNumber:small?3:6,axisLabel:{color:muted,fontSize:10,hideOverlap:true,formatter:v=>num(v,1)+(change?'':'%')},splitLine:{lineStyle:{color:line,type:'dashed'}}},
+  yAxis:{type:'category',inverse:true,data:rows.map(r=>r[0]),axisTick:{show:false},axisLabel:{color:ink,fontSize:11,width:small?74:145,overflow:'truncate',formatter:v=>small?v.replace(/ Beschäftigten?$/,'').replace('Formale Bildung','Bildung'):v}},
+  tooltip:{trigger:'axis',formatter:ps=>ps[0].name+'\n'+ps.map(p=>p.seriesName+'  '+format(typeof p.value==='number'?p.value:null)+(change?' Pp.':'')).join('\n')},
+  series:names.map((name,i)=>({name,type:'bar',barWidth:12,data:rows.map(r=>r[i+1]),label:{show:!small,position:'right',fontSize:11,color:ink,formatter:p=>format(p.value)}}))
+ })
+}
+function euroChange(years,pick,charts,footer,link){
+ const [year,previous]=years
+ if(Number(year)-Number(previous)!==1)return
+ const [,labels,keys]=charts[1]
+ const names=['Deutschland','EU-27'],flags=new Set()
+ const rows=[['Insgesamt',charts[0][1]],...keys.map((key,i)=>[labels[i],key])].map(([label,key])=>{
+  const before=pick(key,previous),after=pick(key,year)
+  for(const r of [...before,...after])if(r?.flag)flags.add(r.flag)
+  return [label,...after.map((r,j)=>annualChange(r?.value,before[j]?.value))]
+ })
+ if(!rows.some(row=>row.slice(1).some(Number.isFinite)))return
+ const business=keys.includes('GE250')
+ chart(business?'Wie verändert sich die KI-Nutzung in Unternehmen?':'Wie verändert sich die Nutzung generativer KI?',footer,null,()=>({
+  sub:previous+' bis '+year+', Veränderung in Prozentpunkten',
+  head:[business?'Unternehmensgröße':'Einsatz',...names.map(n=>n+' (Prozentpunkte)')],rows,
+  html:'<small>'+(business?'Anteil der Unternehmen ab zehn Beschäftigten in den erfassten Branchen.':'Anteil der 16- bis 74-Jährigen. Mehrfachnennungen sind möglich.')+(flags.size?' Eurostat-Flags '+esc([...flags].join(', ')):'')+'</small>',
+  option:groupedShares(rows,names,true),credit:[[link],['Eurostat ist für diese Aufbereitung nicht verantwortlich.']]
+ }))
 }

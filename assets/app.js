@@ -147,6 +147,7 @@ function euro(source,id,title,n,charts){
    return {sub:sub+(keys?', '+years[i]:'')+(flags.length?' (Eurostat-Flags '+flags.join(', ')+')':''),head:['Gruppe','Deutschland','EU-27'],rows:l.map((v,j)=>[v,...values[j].map(pct)]),option:compareOption(l,values),credit:[[link],['Eurostat ist für diese Aufbereitung nicht verantwortlich.']]}
   })
  }
+ euroChange(years,pick,charts,footer,link)
 }
 async function load(){
  try{
@@ -250,10 +251,12 @@ $('#reset').onclick=()=>{
 function buildLayout(saved,studio,metrics){
  const groups=[...document.querySelectorAll('#dash section')]
  const cards=new Map(),orig=[]
+ const additions=new Set(['wirtschaft-2','gesellschaft-2','vercel-2','signals-2'])
  for(const section of groups){
   Array.from(section.querySelectorAll('article')).forEach((a,i)=>{
    const id=section.id+'-'+(section.id==='studio'?studio[i].id:i)
-   const width=section.id==='modelle'?[7,5,12,6,6][i]:section.id==='studio'&&studio[i].full?12:6
+   const width=additions.has(id)?12:section.id==='modelle'?[7,5,12,6,6][i]:section.id==='studio'&&studio[i].full?12:6
+   if(additions.has(id)){a.id=id;a.style.gridColumn='1/-1'}
    a.dataset.card=id
    cards.set(id,a)
    orig.push({id,width,visible:true,title:a.querySelector('h3').textContent})
@@ -274,7 +277,10 @@ function buildLayout(saved,studio,metrics){
    const el=document.getElementById(id)
    if(groups.includes(el))$('#dash').append(el)
   }
-  for(const c of layout.cards){
+  // Older published layouts predate the four built-in charts. Keep explicit choices.
+  const missing=orig.filter(c=>additions.has(c.id)&&layout.groups.includes(c.id.split('-')[0])&&
+   !layout.cards.some(x=>x.id===c.id)&&layout.cards.some(x=>x.visible&&x.id.split('-')[0]===c.id.split('-')[0]))
+  for(const c of [...layout.cards,...missing]){
    const a=cards.get(c.id)
    if(!a)continue
    a.parentElement.append(a)

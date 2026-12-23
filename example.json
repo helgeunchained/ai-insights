@@ -1,0 +1,2330 @@
+{
+  "anthropic": {
+    "fetched": "2025-11-02T00:00:00Z",
+    "period": "2026-10",
+    "rows": [
+      {
+        "date": "2025-10",
+        "metric": "collaboration_bucket_augmentation_pct",
+        "value": 10
+      },
+      {
+        "date": "2025-10",
+        "metric": "collaboration_bucket_automation_pct",
+        "value": 23
+      },
+      {
+        "date": "2025-10",
+        "metric": "use_case_coursework_pct",
+        "value": 36
+      },
+      {
+        "date": "2025-10",
+        "metric": "use_case_personal_pct",
+        "value": 49
+      },
+      {
+        "date": "2025-10",
+        "metric": "use_case_work_pct",
+        "value": 62
+      },
+      {
+        "date": "2025-11",
+        "metric": "collaboration_bucket_augmentation_pct",
+        "value": 75
+      },
+      {
+        "date": "2025-11",
+        "metric": "collaboration_bucket_automation_pct",
+        "value": 18
+      },
+      {
+        "date": "2025-11",
+        "metric": "use_case_coursework_pct",
+        "value": 31
+      },
+      {
+        "date": "2025-11",
+        "metric": "use_case_personal_pct",
+        "value": 44
+      },
+      {
+        "date": "2025-11",
+        "metric": "use_case_work_pct",
+        "value": 57
+      },
+      {
+        "date": "2025-12",
+        "metric": "collaboration_bucket_augmentation_pct",
+        "value": 70
+      },
+      {
+        "date": "2025-12",
+        "metric": "collaboration_bucket_automation_pct",
+        "value": 13
+      },
+      {
+        "date": "2025-12",
+        "metric": "use_case_coursework_pct",
+        "value": 26
+      },
+      {
+        "date": "2025-12",
+        "metric": "use_case_personal_pct",
+        "value": 39
+      },
+      {
+        "date": "2025-12",
+        "metric": "use_case_work_pct",
+        "value": 52
+      },
+      {
+        "date": "2026-01",
+        "metric": "collaboration_bucket_augmentation_pct",
+        "value": 65
+      },
+      {
+        "date": "2026-01",
+        "metric": "collaboration_bucket_automation_pct",
+        "value": 78
+      },
+      {
+        "date": "2026-01",
+        "metric": "use_case_coursework_pct",
+        "value": 21
+      },
+      {
+        "date": "2026-01",
+        "metric": "use_case_personal_pct",
+        "value": 34
+      },
+      {
+        "date": "2026-01",
+        "metric": "use_case_work_pct",
+        "value": 47
+      },
+      {
+        "date": "2026-02",
+        "metric": "collaboration_bucket_augmentation_pct",
+        "value": 60
+      },
+      {
+        "date": "2026-02",
+        "metric": "collaboration_bucket_automation_pct",
+        "value": 73
+      },
+      {
+        "date": "2026-02",
+        "metric": "use_case_coursework_pct",
+        "value": 16
+      },
+      {
+        "date": "2026-02",
+        "metric": "use_case_personal_pct",
+        "value": 29
+      },
+      {
+        "date": "2026-02",
+        "metric": "use_case_work_pct",
+        "value": 42
+      },
+      {
+        "date": "2026-03",
+        "metric": "collaboration_bucket_augmentation_pct",
+        "value": 55
+      },
+      {
+        "date": "2026-03",
+        "metric": "collaboration_bucket_automation_pct",
+        "value": 68
+      },
+      {
+        "date": "2026-03",
+        "metric": "use_case_coursework_pct",
+        "value": 11
+      },
+      {
+        "date": "2026-03",
+        "metric": "use_case_personal_pct",
+        "value": 24
+      },
+      {
+        "date": "2026-03",
+        "metric": "use_case_work_pct",
+        "value": 37
+      },
+      {
+        "date": "2026-04",
+        "metric": "collaboration_bucket_augmentation_pct",
+        "value": 50
+      },
+      {
+        "date": "2026-04",
+        "metric": "collaboration_bucket_automation_pct",
+        "value": 63
+      },
+      {
+        "date": "2026-04",
+        "metric": "use_case_coursework_pct",
+        "value": 76
+      },
+      {
+        "date": "2026-04",
+        "metric": "use_case_personal_pct",
+        "value": 19
+      },
+      {
+        "date": "2026-04",
+        "metric": "use_case_work_pct",
+        "value": 32
+      },
+      {
+        "date": "2026-05",
+        "metric": "collaboration_bucket_augmentation_pct",
+        "value": 45
+      },
+      {
+        "date": "2026-05",
+        "metric": "collaboration_bucket_automation_pct",
+        "value": 58
+      },
+      {
+        "date": "2026-05",
+        "metric": "use_case_coursework_pct",
+        "value": 71
+      },
+      {
+        "date": "2026-05",
+        "metric": "use_case_personal_pct",
+        "value": 14
+      },
+      {
+        "date": "2026-05",
+        "metric": "use_case_work_pct",
+        "value": 27
+      },
+      {
+        "date": "2026-06",
+        "metric": "collaboration_bucket_augmentation_pct",
+        "value": 40
+      },
+      {
+        "date": "2026-06",
+        "metric": "collaboration_bucket_automation_pct",
+        "value": 53
+      },
+      {
+        "date": "2026-06",
+        "metric": "use_case_coursework_pct",
+        "value": 66
+      },
+      {
+        "date": "2026-06",
+        "metric": "use_case_personal_pct",
+        "value": 79
+      },
+      {
+        "date": "2026-06",
+        "metric": "use_case_work_pct",
+        "value": 22
+      },
+      {
+        "date": "2026-07",
+        "metric": "collaboration_bucket_augmentation_pct",
+        "value": 35
+      },
+      {
+        "date": "2026-07",
+        "metric": "collaboration_bucket_automation_pct",
+        "value": 48
+      },
+      {
+        "date": "2026-07",
+        "metric": "use_case_coursework_pct",
+        "value": 61
+      },
+      {
+        "date": "2026-07",
+        "metric": "use_case_personal_pct",
+        "value": 74
+      },
+      {
+        "date": "2026-07",
+        "metric": "use_case_work_pct",
+        "value": 17
+      },
+      {
+        "date": "2026-08",
+        "metric": "collaboration_bucket_augmentation_pct",
+        "value": 30
+      },
+      {
+        "date": "2026-08",
+        "metric": "collaboration_bucket_automation_pct",
+        "value": 43
+      },
+      {
+        "date": "2026-08",
+        "metric": "use_case_coursework_pct",
+        "value": 56
+      },
+      {
+        "date": "2026-08",
+        "metric": "use_case_personal_pct",
+        "value": 69
+      },
+      {
+        "date": "2026-08",
+        "metric": "use_case_work_pct",
+        "value": 12
+      },
+      {
+        "date": "2026-09",
+        "metric": "collaboration_bucket_augmentation_pct",
+        "value": 25
+      },
+      {
+        "date": "2026-09",
+        "metric": "collaboration_bucket_automation_pct",
+        "value": 38
+      },
+      {
+        "date": "2026-09",
+        "metric": "use_case_coursework_pct",
+        "value": 51
+      },
+      {
+        "date": "2026-09",
+        "metric": "use_case_personal_pct",
+        "value": 64
+      },
+      {
+        "date": "2026-09",
+        "metric": "use_case_work_pct",
+        "value": 77
+      },
+      {
+        "date": "2026-10",
+        "metric": "collaboration_bucket_augmentation_pct",
+        "value": 20
+      },
+      {
+        "date": "2026-10",
+        "metric": "collaboration_bucket_automation_pct",
+        "value": 33
+      },
+      {
+        "date": "2026-10",
+        "metric": "use_case_coursework_pct",
+        "value": 46
+      },
+      {
+        "date": "2026-10",
+        "metric": "use_case_personal_pct",
+        "value": 59
+      },
+      {
+        "date": "2026-10",
+        "metric": "use_case_work_pct",
+        "value": 72
+      }
+    ],
+    "version": "v1.0"
+  },
+  "google": {
+    "curated": true,
+    "period": "2026-10-28",
+    "rows": [
+      {
+        "date": "2025-10-29",
+        "metric": "mau_millions",
+        "qualifier": ">",
+        "url": "https://abc.xyz/investor/events/event-details/2025/2025-Q3-Earnings-Call-2025-4OI4Bac_Q9/default.aspx",
+        "value": 10
+      },
+      {
+        "date": "2025-10-29",
+        "metric": "tpm_billions",
+        "qualifier": "",
+        "url": "https://abc.xyz/investor/events/event-details/2025/2025-Q3-Earnings-Call-2025-4OI4Bac_Q9/default.aspx",
+        "value": 23
+      },
+      {
+        "date": "2026-02-04",
+        "metric": "mau_millions",
+        "qualifier": ">",
+        "url": "https://abc.xyz/investor/events/event-details/2026/2025-Q4-Earnings-Call-2026-Dr_C033hS6/default.aspx",
+        "value": 36
+      },
+      {
+        "date": "2026-02-04",
+        "metric": "tpm_billions",
+        "qualifier": ">",
+        "url": "https://abc.xyz/investor/events/event-details/2026/2025-Q4-Earnings-Call-2026-Dr_C033hS6/default.aspx",
+        "value": 49
+      },
+      {
+        "date": "2026-04-29",
+        "metric": "tpm_billions",
+        "qualifier": ">",
+        "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q1-Earnings-Call-2026-nW8kCrBAKS/default.aspx",
+        "value": 62
+      },
+      {
+        "date": "2026-07-22",
+        "metric": "mau_millions",
+        "qualifier": "",
+        "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q2-Earnings-Call-2026-GgTAq7Is0z/default.aspx",
+        "value": 75
+      },
+      {
+        "date": "2026-07-22",
+        "metric": "tpm_billions",
+        "qualifier": "≈",
+        "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q2-Earnings-Call-2026-GgTAq7Is0z/default.aspx",
+        "value": 18
+      },
+      {
+        "date": "2026-08-11",
+        "metric": "mau_millions",
+        "qualifier": ">",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/one-billion-monthly-users/",
+        "value": 31
+      },
+      {
+        "date": "2026-10-28",
+        "metric": "tpm_billions",
+        "qualifier": "knapp",
+        "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx",
+        "value": 44
+      }
+    ]
+  },
+  "isoc_ai_iaiu": {
+    "as_of": "2025-11-02T00:00:00Z",
+    "fetched": "2025-11-02T00:00:00Z",
+    "period": "2026",
+    "rows": [
+      {
+        "flag": "",
+        "freq": "A",
+        "geo": "DE",
+        "ind_type": "IND_TOTAL",
+        "indic_is": "I_IUAI",
+        "time": "2025",
+        "unit": "PC_IND",
+        "value": 10
+      },
+      {
+        "flag": "",
+        "freq": "A",
+        "geo": "DE",
+        "ind_type": "IND_TOTAL",
+        "indic_is": "I_IUAI",
+        "time": "2026",
+        "unit": "PC_IND",
+        "value": 23
+      },
+      {
+        "flag": "",
+        "freq": "A",
+        "geo": "EU27_2020",
+        "ind_type": "IND_TOTAL",
+        "indic_is": "I_IUAI",
+        "time": "2025",
+        "unit": "PC_IND",
+        "value": 36
+      },
+      {
+        "flag": "",
+        "freq": "A",
+        "geo": "EU27_2020",
+        "ind_type": "IND_TOTAL",
+        "indic_is": "I_IUAI",
+        "time": "2026",
+        "unit": "PC_IND",
+        "value": 49
+      },
+      {
+        "flag": "",
+        "freq": "A",
+        "geo": "DE",
+        "ind_type": "IND_TOTAL",
+        "indic_is": "I_IUAIFE",
+        "time": "2025",
+        "unit": "PC_IND",
+        "value": 62
+      },
+      {
+        "flag": "",
+        "freq": "A",
+        "geo": "DE",
+        "ind_type": "IND_TOTAL",
+        "indic_is": "I_IUAIFE",
+        "time": "2026",
+        "unit": "PC_IND",
+        "value": 75
+      },
+      {
+        "flag": "",
+        "freq": "A",
+        "geo": "EU27_2020",
+        "ind_type": "IND_TOTAL",
+        "indic_is": "I_IUAIFE",
+        "time": "2025",
+        "unit": "PC_IND",
+        "value": 18
+      },
+      {
+        "flag": "",
+        "freq": "A",
+        "geo": "EU27_2020",
+        "ind_type": "IND_TOTAL",
+        "indic_is": "I_IUAIFE",
+        "time": "2026",
+        "unit": "PC_IND",
+        "value": 31
+      },
+      {
+        "flag": "",
+        "freq": "A",
+        "geo": "DE",
+        "ind_type": "IND_TOTAL",
+        "indic_is": "I_IUAIPR",
+        "time": "2025",
+        "unit": "PC_IND",
+        "value": 44
+      },
+      {
+        "flag": "",
+        "freq": "A",
+        "geo": "DE",
+        "ind_type": "IND_TOTAL",
+        "indic_is": "I_IUAIPR",
+        "time": "2026",
+        "unit": "PC_IND",
+        "value": 57
+      },
+      {
+        "flag": "",
+        "freq": "A",
+        "geo": "EU27_2020",
+        "ind_type": "IND_TOTAL",
+        "indic_is": "I_IUAIPR",
+        "time": "2025",
+        "unit": "PC_IND",
+        "value": 70
+      },
+      {
+        "flag": "",
+        "freq": "A",
+        "geo": "EU27_2020",
+        "ind_type": "IND_TOTAL",
+        "indic_is": "I_IUAIPR",
+        "time": "2026",
+        "unit": "PC_IND",
+        "value": 13
+      },
+      {
+        "flag": "",
+        "freq": "A",
+        "geo": "DE",
+        "ind_type": "IND_TOTAL",
+        "indic_is": "I_IUAIWP",
+        "time": "2025",
+        "unit": "PC_IND",
+        "value": 26
+      },
+      {
+        "flag": "",
+        "freq": "A",
+        "geo": "DE",
+        "ind_type": "IND_TOTAL",
+        "indic_is": "I_IUAIWP",
+        "time": "2026",
+        "unit": "PC_IND",
+        "value": 39
+      },
+      {
+        "flag": "",
+        "freq": "A",
+        "geo": "EU27_2020",
+        "ind_type": "IND_TOTAL",
+        "indic_is": "I_IUAIWP",
+        "time": "2025",
+        "unit": "PC_IND",
+        "value": 52
+      },
+      {
+        "flag": "",
+        "freq": "A",
+        "geo": "EU27_2020",
+        "ind_type": "IND_TOTAL",
+        "indic_is": "I_IUAIWP",
+        "time": "2026",
+        "unit": "PC_IND",
+        "value": 65
+      }
+    ]
+  },
+  "isoc_e_aits": {
+    "as_of": "2025-11-02T00:00:00Z",
+    "fetched": "2025-11-02T00:00:00Z",
+    "period": "2026",
+    "rows": [
+      {
+        "ai_tech": "ANY",
+        "flag": "",
+        "freq": "A",
+        "geo": "DE",
+        "nace_r2_1": "C10-T951_X_L",
+        "sizeclas": "10-249",
+        "time": "2025",
+        "unit": "PC_ENT",
+        "value": 10
+      },
+      {
+        "ai_tech": "ANY",
+        "flag": "",
+        "freq": "A",
+        "geo": "DE",
+        "nace_r2_1": "C10-T951_X_L",
+        "sizeclas": "10-249",
+        "time": "2026",
+        "unit": "PC_ENT",
+        "value": 23
+      },
+      {
+        "ai_tech": "ANY",
+        "flag": "",
+        "freq": "A",
+        "geo": "EU27_2020",
+        "nace_r2_1": "C10-T951_X_L",
+        "sizeclas": "10-249",
+        "time": "2025",
+        "unit": "PC_ENT",
+        "value": 36
+      },
+      {
+        "ai_tech": "ANY",
+        "flag": "",
+        "freq": "A",
+        "geo": "EU27_2020",
+        "nace_r2_1": "C10-T951_X_L",
+        "sizeclas": "10-249",
+        "time": "2026",
+        "unit": "PC_ENT",
+        "value": 49
+      },
+      {
+        "ai_tech": "ANY",
+        "flag": "",
+        "freq": "A",
+        "geo": "DE",
+        "nace_r2_1": "C10-T951_X_L",
+        "sizeclas": "10-49",
+        "time": "2025",
+        "unit": "PC_ENT",
+        "value": 62
+      },
+      {
+        "ai_tech": "ANY",
+        "flag": "",
+        "freq": "A",
+        "geo": "DE",
+        "nace_r2_1": "C10-T951_X_L",
+        "sizeclas": "10-49",
+        "time": "2026",
+        "unit": "PC_ENT",
+        "value": 75
+      },
+      {
+        "ai_tech": "ANY",
+        "flag": "",
+        "freq": "A",
+        "geo": "EU27_2020",
+        "nace_r2_1": "C10-T951_X_L",
+        "sizeclas": "10-49",
+        "time": "2025",
+        "unit": "PC_ENT",
+        "value": 18
+      },
+      {
+        "ai_tech": "ANY",
+        "flag": "",
+        "freq": "A",
+        "geo": "EU27_2020",
+        "nace_r2_1": "C10-T951_X_L",
+        "sizeclas": "10-49",
+        "time": "2026",
+        "unit": "PC_ENT",
+        "value": 31
+      },
+      {
+        "ai_tech": "ANY",
+        "flag": "",
+        "freq": "A",
+        "geo": "DE",
+        "nace_r2_1": "C10-T951_X_L",
+        "sizeclas": "50-249",
+        "time": "2025",
+        "unit": "PC_ENT",
+        "value": 44
+      },
+      {
+        "ai_tech": "ANY",
+        "flag": "",
+        "freq": "A",
+        "geo": "DE",
+        "nace_r2_1": "C10-T951_X_L",
+        "sizeclas": "50-249",
+        "time": "2026",
+        "unit": "PC_ENT",
+        "value": 57
+      },
+      {
+        "ai_tech": "ANY",
+        "flag": "",
+        "freq": "A",
+        "geo": "EU27_2020",
+        "nace_r2_1": "C10-T951_X_L",
+        "sizeclas": "50-249",
+        "time": "2025",
+        "unit": "PC_ENT",
+        "value": 70
+      },
+      {
+        "ai_tech": "ANY",
+        "flag": "",
+        "freq": "A",
+        "geo": "EU27_2020",
+        "nace_r2_1": "C10-T951_X_L",
+        "sizeclas": "50-249",
+        "time": "2026",
+        "unit": "PC_ENT",
+        "value": 13
+      },
+      {
+        "ai_tech": "ANY",
+        "flag": "",
+        "freq": "A",
+        "geo": "DE",
+        "nace_r2_1": "C10-T951_X_L",
+        "sizeclas": "GE10",
+        "time": "2025",
+        "unit": "PC_ENT",
+        "value": 26
+      },
+      {
+        "ai_tech": "ANY",
+        "flag": "",
+        "freq": "A",
+        "geo": "DE",
+        "nace_r2_1": "C10-T951_X_L",
+        "sizeclas": "GE10",
+        "time": "2026",
+        "unit": "PC_ENT",
+        "value": 39
+      },
+      {
+        "ai_tech": "ANY",
+        "flag": "",
+        "freq": "A",
+        "geo": "EU27_2020",
+        "nace_r2_1": "C10-T951_X_L",
+        "sizeclas": "GE10",
+        "time": "2025",
+        "unit": "PC_ENT",
+        "value": 52
+      },
+      {
+        "ai_tech": "ANY",
+        "flag": "",
+        "freq": "A",
+        "geo": "EU27_2020",
+        "nace_r2_1": "C10-T951_X_L",
+        "sizeclas": "GE10",
+        "time": "2026",
+        "unit": "PC_ENT",
+        "value": 65
+      },
+      {
+        "ai_tech": "ANY",
+        "flag": "",
+        "freq": "A",
+        "geo": "DE",
+        "nace_r2_1": "C10-T951_X_L",
+        "sizeclas": "GE250",
+        "time": "2025",
+        "unit": "PC_ENT",
+        "value": 78
+      },
+      {
+        "ai_tech": "ANY",
+        "flag": "",
+        "freq": "A",
+        "geo": "DE",
+        "nace_r2_1": "C10-T951_X_L",
+        "sizeclas": "GE250",
+        "time": "2026",
+        "unit": "PC_ENT",
+        "value": 21
+      },
+      {
+        "ai_tech": "ANY",
+        "flag": "",
+        "freq": "A",
+        "geo": "EU27_2020",
+        "nace_r2_1": "C10-T951_X_L",
+        "sizeclas": "GE250",
+        "time": "2025",
+        "unit": "PC_ENT",
+        "value": 34
+      },
+      {
+        "ai_tech": "ANY",
+        "flag": "",
+        "freq": "A",
+        "geo": "EU27_2020",
+        "nace_r2_1": "C10-T951_X_L",
+        "sizeclas": "GE250",
+        "time": "2026",
+        "unit": "PC_ENT",
+        "value": 47
+      }
+    ]
+  },
+  "layout": {
+    "auto": true,
+    "cards": [
+      {
+        "id": "modelle-0",
+        "visible": true,
+        "width": 7
+      },
+      {
+        "id": "modelle-1",
+        "visible": true,
+        "width": 5
+      },
+      {
+        "id": "modelle-2",
+        "visible": true,
+        "width": 12
+      },
+      {
+        "id": "modelle-3",
+        "visible": true,
+        "width": 6
+      },
+      {
+        "id": "modelle-4",
+        "visible": true,
+        "width": 6
+      },
+      {
+        "id": "wirtschaft-0",
+        "visible": true,
+        "width": 6
+      },
+      {
+        "id": "wirtschaft-1",
+        "visible": true,
+        "width": 6
+      },
+      {
+        "id": "gesellschaft-0",
+        "visible": true,
+        "width": 6
+      },
+      {
+        "id": "gesellschaft-1",
+        "visible": true,
+        "width": 6
+      },
+      {
+        "id": "vercel-0",
+        "visible": true,
+        "width": 6
+      },
+      {
+        "id": "vercel-1",
+        "visible": true,
+        "width": 6
+      },
+      {
+        "id": "signals-0",
+        "visible": true,
+        "width": 6
+      },
+      {
+        "id": "signals-1",
+        "visible": true,
+        "width": 6
+      },
+      {
+        "id": "anthropic-0",
+        "visible": true,
+        "width": 6
+      },
+      {
+        "id": "anthropic-1",
+        "visible": true,
+        "width": 6
+      },
+      {
+        "id": "google-0",
+        "visible": true,
+        "width": 6
+      },
+      {
+        "id": "google-1",
+        "visible": true,
+        "width": 6
+      }
+    ],
+    "groups": [
+      "modelle",
+      "wirtschaft",
+      "gesellschaft",
+      "vercel",
+      "signals",
+      "anthropic",
+      "google"
+    ]
+  },
+  "openrouter": {
+    "as_of": "2025-11-02T00:00:00Z",
+    "days": {
+      "2025-11-01": {
+        "demo/model-a": 12000,
+        "demo/model-b": 2400
+      },
+      "2025-11-02": {
+        "demo/model-a": 23000,
+        "demo/model-b": 8700
+      }
+    },
+    "fetched": "2025-11-02T00:00:00Z",
+    "gaps": [],
+    "period": "2025-11-02"
+  },
+  "signals": {
+    "fetched": "2025-11-02T00:00:00Z",
+    "period": "2026-09",
+    "rows": [
+      {
+        "date": "2025-10",
+        "metric": "topic",
+        "name": "Multimedia",
+        "value": 10
+      },
+      {
+        "date": "2025-10",
+        "metric": "topic",
+        "name": "Other/Unknown",
+        "value": 23
+      },
+      {
+        "date": "2025-10",
+        "metric": "topic",
+        "name": "Practical Guidance",
+        "value": 36
+      },
+      {
+        "date": "2025-10",
+        "metric": "topic",
+        "name": "Seeking information",
+        "value": 49
+      },
+      {
+        "date": "2025-10",
+        "metric": "topic",
+        "name": "Self-expression",
+        "value": 62
+      },
+      {
+        "date": "2025-10",
+        "metric": "topic",
+        "name": "Technical help",
+        "value": 75
+      },
+      {
+        "date": "2025-10",
+        "metric": "topic",
+        "name": "Writing",
+        "value": 18
+      },
+      {
+        "date": "2025-11",
+        "metric": "topic",
+        "name": "Multimedia",
+        "value": 31
+      },
+      {
+        "date": "2025-11",
+        "metric": "topic",
+        "name": "Other/Unknown",
+        "value": 44
+      },
+      {
+        "date": "2025-11",
+        "metric": "topic",
+        "name": "Practical Guidance",
+        "value": 57
+      },
+      {
+        "date": "2025-11",
+        "metric": "topic",
+        "name": "Seeking information",
+        "value": 70
+      },
+      {
+        "date": "2025-11",
+        "metric": "topic",
+        "name": "Self-expression",
+        "value": 13
+      },
+      {
+        "date": "2025-11",
+        "metric": "topic",
+        "name": "Technical help",
+        "value": 26
+      },
+      {
+        "date": "2025-11",
+        "metric": "topic",
+        "name": "Writing",
+        "value": 39
+      },
+      {
+        "date": "2025-12",
+        "metric": "topic",
+        "name": "Multimedia",
+        "value": 52
+      },
+      {
+        "date": "2025-12",
+        "metric": "topic",
+        "name": "Other/Unknown",
+        "value": 65
+      },
+      {
+        "date": "2025-12",
+        "metric": "topic",
+        "name": "Practical Guidance",
+        "value": 78
+      },
+      {
+        "date": "2025-12",
+        "metric": "topic",
+        "name": "Seeking information",
+        "value": 21
+      },
+      {
+        "date": "2025-12",
+        "metric": "topic",
+        "name": "Self-expression",
+        "value": 34
+      },
+      {
+        "date": "2025-12",
+        "metric": "topic",
+        "name": "Technical help",
+        "value": 47
+      },
+      {
+        "date": "2025-12",
+        "metric": "topic",
+        "name": "Writing",
+        "value": 60
+      },
+      {
+        "date": "2026-01",
+        "metric": "topic",
+        "name": "Multimedia",
+        "value": 73
+      },
+      {
+        "date": "2026-01",
+        "metric": "topic",
+        "name": "Other/Unknown",
+        "value": 16
+      },
+      {
+        "date": "2026-01",
+        "metric": "topic",
+        "name": "Practical Guidance",
+        "value": 29
+      },
+      {
+        "date": "2026-01",
+        "metric": "topic",
+        "name": "Seeking information",
+        "value": 42
+      },
+      {
+        "date": "2026-01",
+        "metric": "topic",
+        "name": "Self-expression",
+        "value": 55
+      },
+      {
+        "date": "2026-01",
+        "metric": "topic",
+        "name": "Technical help",
+        "value": 68
+      },
+      {
+        "date": "2026-01",
+        "metric": "topic",
+        "name": "Writing",
+        "value": 11
+      },
+      {
+        "date": "2026-02",
+        "metric": "topic",
+        "name": "Multimedia",
+        "value": 24
+      },
+      {
+        "date": "2026-02",
+        "metric": "topic",
+        "name": "Other/Unknown",
+        "value": 37
+      },
+      {
+        "date": "2026-02",
+        "metric": "topic",
+        "name": "Practical Guidance",
+        "value": 50
+      },
+      {
+        "date": "2026-02",
+        "metric": "topic",
+        "name": "Seeking information",
+        "value": 63
+      },
+      {
+        "date": "2026-02",
+        "metric": "topic",
+        "name": "Self-expression",
+        "value": 76
+      },
+      {
+        "date": "2026-02",
+        "metric": "topic",
+        "name": "Technical help",
+        "value": 19
+      },
+      {
+        "date": "2026-02",
+        "metric": "topic",
+        "name": "Writing",
+        "value": 32
+      },
+      {
+        "date": "2026-03",
+        "metric": "topic",
+        "name": "Multimedia",
+        "value": 45
+      },
+      {
+        "date": "2026-03",
+        "metric": "topic",
+        "name": "Other/Unknown",
+        "value": 58
+      },
+      {
+        "date": "2026-03",
+        "metric": "topic",
+        "name": "Practical Guidance",
+        "value": 71
+      },
+      {
+        "date": "2026-03",
+        "metric": "topic",
+        "name": "Seeking information",
+        "value": 14
+      },
+      {
+        "date": "2026-03",
+        "metric": "topic",
+        "name": "Self-expression",
+        "value": 27
+      },
+      {
+        "date": "2026-03",
+        "metric": "topic",
+        "name": "Technical help",
+        "value": 40
+      },
+      {
+        "date": "2026-03",
+        "metric": "topic",
+        "name": "Writing",
+        "value": 53
+      },
+      {
+        "date": "2026-04",
+        "metric": "topic",
+        "name": "Multimedia",
+        "value": 66
+      },
+      {
+        "date": "2026-04",
+        "metric": "topic",
+        "name": "Other/Unknown",
+        "value": 79
+      },
+      {
+        "date": "2026-04",
+        "metric": "topic",
+        "name": "Practical Guidance",
+        "value": 22
+      },
+      {
+        "date": "2026-04",
+        "metric": "topic",
+        "name": "Seeking information",
+        "value": 35
+      },
+      {
+        "date": "2026-04",
+        "metric": "topic",
+        "name": "Self-expression",
+        "value": 48
+      },
+      {
+        "date": "2026-04",
+        "metric": "topic",
+        "name": "Technical help",
+        "value": 61
+      },
+      {
+        "date": "2026-04",
+        "metric": "topic",
+        "name": "Writing",
+        "value": 74
+      },
+      {
+        "date": "2026-05",
+        "metric": "topic",
+        "name": "Multimedia",
+        "value": 17
+      },
+      {
+        "date": "2026-05",
+        "metric": "topic",
+        "name": "Other/Unknown",
+        "value": 30
+      },
+      {
+        "date": "2026-05",
+        "metric": "topic",
+        "name": "Practical Guidance",
+        "value": 43
+      },
+      {
+        "date": "2026-05",
+        "metric": "topic",
+        "name": "Seeking information",
+        "value": 56
+      },
+      {
+        "date": "2026-05",
+        "metric": "topic",
+        "name": "Self-expression",
+        "value": 69
+      },
+      {
+        "date": "2026-05",
+        "metric": "topic",
+        "name": "Technical help",
+        "value": 12
+      },
+      {
+        "date": "2026-05",
+        "metric": "topic",
+        "name": "Writing",
+        "value": 25
+      },
+      {
+        "date": "2026-06",
+        "metric": "topic",
+        "name": "Multimedia",
+        "value": 38
+      },
+      {
+        "date": "2026-06",
+        "metric": "topic",
+        "name": "Other/Unknown",
+        "value": 51
+      },
+      {
+        "date": "2026-06",
+        "metric": "topic",
+        "name": "Practical Guidance",
+        "value": 64
+      },
+      {
+        "date": "2026-06",
+        "metric": "topic",
+        "name": "Seeking information",
+        "value": 77
+      },
+      {
+        "date": "2026-06",
+        "metric": "topic",
+        "name": "Self-expression",
+        "value": 20
+      },
+      {
+        "date": "2026-06",
+        "metric": "topic",
+        "name": "Technical help",
+        "value": 33
+      },
+      {
+        "date": "2026-06",
+        "metric": "topic",
+        "name": "Writing",
+        "value": 46
+      },
+      {
+        "date": "2026-07",
+        "metric": "topic",
+        "name": "Multimedia",
+        "value": 59
+      },
+      {
+        "date": "2026-07",
+        "metric": "topic",
+        "name": "Other/Unknown",
+        "value": 72
+      },
+      {
+        "date": "2026-07",
+        "metric": "topic",
+        "name": "Practical Guidance",
+        "value": 15
+      },
+      {
+        "date": "2026-07",
+        "metric": "topic",
+        "name": "Seeking information",
+        "value": 28
+      },
+      {
+        "date": "2026-07",
+        "metric": "topic",
+        "name": "Self-expression",
+        "value": 41
+      },
+      {
+        "date": "2026-07",
+        "metric": "topic",
+        "name": "Technical help",
+        "value": 54
+      },
+      {
+        "date": "2026-07",
+        "metric": "topic",
+        "name": "Writing",
+        "value": 67
+      },
+      {
+        "date": "2026-08",
+        "metric": "topic",
+        "name": "Multimedia",
+        "value": 10
+      },
+      {
+        "date": "2026-08",
+        "metric": "topic",
+        "name": "Other/Unknown",
+        "value": 23
+      },
+      {
+        "date": "2026-08",
+        "metric": "topic",
+        "name": "Practical Guidance",
+        "value": 36
+      },
+      {
+        "date": "2026-08",
+        "metric": "topic",
+        "name": "Seeking information",
+        "value": 49
+      },
+      {
+        "date": "2026-08",
+        "metric": "topic",
+        "name": "Self-expression",
+        "value": 62
+      },
+      {
+        "date": "2026-08",
+        "metric": "topic",
+        "name": "Technical help",
+        "value": 75
+      },
+      {
+        "date": "2026-08",
+        "metric": "topic",
+        "name": "Writing",
+        "value": 18
+      },
+      {
+        "date": "2026-09",
+        "metric": "topic",
+        "name": "Multimedia",
+        "value": 31
+      },
+      {
+        "date": "2026-09",
+        "metric": "topic",
+        "name": "Other/Unknown",
+        "value": 44
+      },
+      {
+        "date": "2026-09",
+        "metric": "topic",
+        "name": "Practical Guidance",
+        "value": 57
+      },
+      {
+        "date": "2026-09",
+        "metric": "topic",
+        "name": "Seeking information",
+        "value": 70
+      },
+      {
+        "date": "2026-09",
+        "metric": "topic",
+        "name": "Self-expression",
+        "value": 13
+      },
+      {
+        "date": "2026-09",
+        "metric": "topic",
+        "name": "Technical help",
+        "value": 26
+      },
+      {
+        "date": "2026-09",
+        "metric": "topic",
+        "name": "Writing",
+        "value": 39
+      },
+      {
+        "date": "2025-10",
+        "metric": "work_related",
+        "name": "0",
+        "value": 52
+      },
+      {
+        "date": "2025-10",
+        "metric": "work_related",
+        "name": "1",
+        "value": 65
+      },
+      {
+        "date": "2025-11",
+        "metric": "work_related",
+        "name": "0",
+        "value": 78
+      },
+      {
+        "date": "2025-11",
+        "metric": "work_related",
+        "name": "1",
+        "value": 21
+      },
+      {
+        "date": "2025-12",
+        "metric": "work_related",
+        "name": "0",
+        "value": 34
+      },
+      {
+        "date": "2025-12",
+        "metric": "work_related",
+        "name": "1",
+        "value": 47
+      },
+      {
+        "date": "2026-01",
+        "metric": "work_related",
+        "name": "0",
+        "value": 60
+      },
+      {
+        "date": "2026-01",
+        "metric": "work_related",
+        "name": "1",
+        "value": 73
+      },
+      {
+        "date": "2026-02",
+        "metric": "work_related",
+        "name": "0",
+        "value": 16
+      },
+      {
+        "date": "2026-02",
+        "metric": "work_related",
+        "name": "1",
+        "value": 29
+      },
+      {
+        "date": "2026-03",
+        "metric": "work_related",
+        "name": "0",
+        "value": 42
+      },
+      {
+        "date": "2026-03",
+        "metric": "work_related",
+        "name": "1",
+        "value": 55
+      },
+      {
+        "date": "2026-04",
+        "metric": "work_related",
+        "name": "0",
+        "value": 68
+      },
+      {
+        "date": "2026-04",
+        "metric": "work_related",
+        "name": "1",
+        "value": 11
+      },
+      {
+        "date": "2026-05",
+        "metric": "work_related",
+        "name": "0",
+        "value": 24
+      },
+      {
+        "date": "2026-05",
+        "metric": "work_related",
+        "name": "1",
+        "value": 37
+      },
+      {
+        "date": "2026-06",
+        "metric": "work_related",
+        "name": "0",
+        "value": 50
+      },
+      {
+        "date": "2026-06",
+        "metric": "work_related",
+        "name": "1",
+        "value": 63
+      },
+      {
+        "date": "2026-07",
+        "metric": "work_related",
+        "name": "0",
+        "value": 76
+      },
+      {
+        "date": "2026-07",
+        "metric": "work_related",
+        "name": "1",
+        "value": 19
+      },
+      {
+        "date": "2026-08",
+        "metric": "work_related",
+        "name": "0",
+        "value": 32
+      },
+      {
+        "date": "2026-08",
+        "metric": "work_related",
+        "name": "1",
+        "value": 45
+      },
+      {
+        "date": "2026-09",
+        "metric": "work_related",
+        "name": "0",
+        "value": 58
+      },
+      {
+        "date": "2026-09",
+        "metric": "work_related",
+        "name": "1",
+        "value": 71
+      }
+    ]
+  },
+  "studio": [],
+  "vercel": {
+    "fetched": "2025-11-02T00:00:00Z",
+    "period": "2026-12-21",
+    "rows": [
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "deepseek",
+        "value": 53
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "openai",
+        "value": 66
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "anthropic",
+        "value": 79
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "google",
+        "value": 22
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "zai",
+        "value": 35
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "alibaba",
+        "value": 48
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "nvidia",
+        "value": 61
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "reflection",
+        "value": 74
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "meta",
+        "value": 17
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "spacexai",
+        "value": 30
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "stealth",
+        "value": 43
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "moonshotai",
+        "value": 56
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "mistral",
+        "value": 69
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "recursive",
+        "value": 12
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "xiaomi",
+        "value": 25
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "minimax",
+        "value": 38
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "thinkingmachines",
+        "value": 51
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "amazon",
+        "value": 64
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "perplexity",
+        "value": 77
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "tencent",
+        "value": 20
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "subquadratic",
+        "value": 33
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "particle",
+        "value": 46
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "inclusionai",
+        "value": 59
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "paperinstruments",
+        "value": 72
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "stepfun",
+        "value": 15
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "quiverai",
+        "value": 28
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "sakana",
+        "value": 41
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "inception",
+        "value": 54
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "scaledown",
+        "value": 67
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "inference-net",
+        "value": 10
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "morph",
+        "value": 23
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "bytedance",
+        "value": 36
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "humansand",
+        "value": 49
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "meituan",
+        "value": 62
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "callstack",
+        "value": 75
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "fireworks",
+        "value": 18
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "cohere",
+        "value": 31
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "elorian",
+        "value": 44
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "interfaze",
+        "value": 57
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "liquid",
+        "value": 70
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "mixedbread",
+        "value": 13
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "requests",
+        "name": "juice",
+        "value": 26
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "anthropic",
+        "value": 39
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "openai",
+        "value": 52
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "google",
+        "value": 65
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "zai",
+        "value": 78
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "deepseek",
+        "value": 21
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "spacexai",
+        "value": 34
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "moonshotai",
+        "value": 47
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "alibaba",
+        "value": 60
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "meta",
+        "value": 73
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "minimax",
+        "value": 16
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "amazon",
+        "value": 29
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "mistral",
+        "value": 42
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "thinkingmachines",
+        "value": 55
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "quiverai",
+        "value": 68
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "perplexity",
+        "value": 11
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "xiaomi",
+        "value": 24
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "nvidia",
+        "value": 37
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "sakana",
+        "value": 50
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "tencent",
+        "value": 63
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "juice",
+        "value": 76
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "particle",
+        "value": 19
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "subquadratic",
+        "value": 32
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "inception",
+        "value": 45
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "morph",
+        "value": 58
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "stepfun",
+        "value": 71
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "bytedance",
+        "value": 14
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "paperinstruments",
+        "value": 27
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "humansand",
+        "value": 40
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "fireworks",
+        "value": 53
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "inclusionai",
+        "value": 66
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "meituan",
+        "value": 79
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "callstack",
+        "value": 22
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "cohere",
+        "value": 35
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "interfaze",
+        "value": 48
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "reflection",
+        "value": 61
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "elorian",
+        "value": 74
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "inference-net",
+        "value": 17
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "liquid",
+        "value": 30
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "mixedbread",
+        "value": 43
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "recursive",
+        "value": 56
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "scaledown",
+        "value": 69
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "spend",
+        "name": "stealth",
+        "value": 12
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "deepseek",
+        "value": 25
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "reflection",
+        "value": 38
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "openai",
+        "value": 51
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "anthropic",
+        "value": 64
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "zai",
+        "value": 77
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "nvidia",
+        "value": 20
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "google",
+        "value": 33
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "meta",
+        "value": 46
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "stealth",
+        "value": 59
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "alibaba",
+        "value": 72
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "moonshotai",
+        "value": 15
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "spacexai",
+        "value": 28
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "xiaomi",
+        "value": 41
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "recursive",
+        "value": 54
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "mistral",
+        "value": 67
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "minimax",
+        "value": 10
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "thinkingmachines",
+        "value": 23
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "amazon",
+        "value": 36
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "subquadratic",
+        "value": 49
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "particle",
+        "value": 62
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "tencent",
+        "value": 75
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "perplexity",
+        "value": 18
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "inception",
+        "value": 31
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "paperinstruments",
+        "value": 44
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "quiverai",
+        "value": 57
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "stepfun",
+        "value": 70
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "meituan",
+        "value": 13
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "inclusionai",
+        "value": 26
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "humansand",
+        "value": 39
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "morph",
+        "value": 52
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "bytedance",
+        "value": 65
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "fireworks",
+        "value": 78
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "sakana",
+        "value": 21
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "callstack",
+        "value": 34
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "juice",
+        "value": 47
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "scaledown",
+        "value": 60
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "cohere",
+        "value": 73
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "elorian",
+        "value": 16
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "inference-net",
+        "value": 29
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "interfaze",
+        "value": 42
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "liquid",
+        "value": 55
+      },
+      {
+        "date": "2026-12-21",
+        "metric": "tokens",
+        "name": "mixedbread",
+        "value": 68
+      }
+    ]
+  },
+  "example": true
+}

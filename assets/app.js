@@ -68,7 +68,7 @@ function chart(title,source,options,make){
 }
 function models(o){
  const days=Object.keys(o.days).sort(),last=days.at(-1)
- const source='<a href="https://openrouter.ai/rankings">OpenRouter ↗</a> / <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> / '+date(o.as_of)
+ const source='<a href="https://openrouter.ai/rankings">OpenRouter</a> / <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> / '+date(o.as_of)
  const credit='Source: OpenRouter (openrouter.ai/rankings), as of '+o.as_of+'.'
  $('#credit').textContent=credit
  const refs=[[credit],['https://openrouter.ai/rankings'],['https://creativecommons.org/licenses/by/4.0/'],['Eigene Darstellung']]
@@ -99,7 +99,7 @@ function models(o){
 function euro(source,id,title,n,charts){
  const years=[...new Set(source.rows.map(r=>r.time))].sort().reverse()
  const link='https://ec.europa.eu/eurostat/databrowser/view/'+id+'/default/table'
- const footer='<a href="'+link+'">Eurostat ↗</a> / '+id+' / Eigene Darstellung'
+ const footer='<a href="'+link+'">Eurostat</a> / '+id+' / Eigene Darstellung'
  const pick=(key,year)=>['DE','EU27_2020'].map(geo=>source.rows.find(r=>r.geo===geo&&r.time===year&&(r.indic_is||r.sizeclas)===key))
  section(n===2?'wirtschaft':'gesellschaft',n,title)
  for(const [name,labels,keys,sub] of charts){
@@ -139,7 +139,7 @@ async function load(){
   if(ready<items.length)setTimeout(load,30000)
  }catch(e){console.error(e);$('#dash').textContent='Daten derzeit nicht verfügbar. Neuer Versuch in 30 Sekunden.';setTimeout(load,30000)}
 }
-load()
+const initialDashboard=load()
 
 const form=$('#ask'),input=$('#question'),dialogue=$('#dialogue')
 let previous='',busy=false
@@ -169,7 +169,7 @@ function showResult(turn,a){
  }
  if(!a.url){part(turn,'small',a.source);return}
  part(turn,'small',a.note+(a.stale?' Letzter Abruf fehlgeschlagen, letzter verfügbarer Stand.':''))
- const link=part(turn,'a',a.source+' ↗')
+ const link=part(turn,'a',a.source)
  link.href=a.url;link.target='_blank';link.rel='noopener noreferrer'
 }
 form.onsubmit=async e=>{
@@ -338,17 +338,38 @@ function renderKpis(metrics,ids=defaultKpis,labels={}){
 }
 
 
+function weeklyIssue(issue,en=false){
+ const paragraphs=issue.text.trim().split(/\n\s*\n/)
+ const published=issue.published||issue.date
+ const stamp=new Date(published+'T12:00:00').toLocaleDateString(en?'en-GB':'de-DE',{dateStyle:'long'})
+ const links=issue.sources.map(u=>{
+  try{
+   const url=new URL(u)
+   if(url.protocol==='https:')return '<a rel="noreferrer" href="'+esc(url.href)+'">'+esc(url.hostname.replace(/^www\./,''))+'</a>'
+  }catch{}
+  return ''
+ }).join('')
+ return '<article class="weekly"><div class="issue-meta">'+(issue.week?(en?'Week ':'KW ')+esc(issue.week):'')+'<time datetime="'+esc(published)+'">'+(en?'Published ':'Veröffentlicht ')+esc(stamp)+'</time></div>'+
+ '<h3>'+esc(issue.title)+'</h3><p>'+esc(paragraphs.shift())+'</p>'+
+ '<details><summary><span>'+(en?'Read full story':'Weiterlesen')+'</span><span>'+(en?'Show less':'Weniger anzeigen')+'</span><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-chevron-down" viewBox="0 0 16 16">  <path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/></svg></summary>'+
+ paragraphs.map(p=>'<p>'+esc(p)+'</p>').join('')+
+ '<div class="issue-links"><strong>'+(en?'Sources':'Quellen')+'</strong>'+links+'</div></details></article>'
+}
 async function loadNews(){
  const list=$('#issues')
  try{
   const response=await fetch('/botnews')
   if(!response.ok)throw Error()
   const issues=await response.json()
-  list.innerHTML=issues.map(issue=>'<details><summary><time>'+(issue.week&&issue.published?'KW '+esc(String(issue.week))+' / Veröffentlicht '+esc(date(issue.published)):esc(date(issue.date)))+'</time>'+esc(issue.title)+'</summary><p>'+esc(issue.text)+'</p><strong>Quellen</strong><ul>'+issue.sources.map(u=>{const url=new URL(u);return url.protocol==='https:'?'<li><a rel="noreferrer" href="'+esc(url.href)+'">'+esc(url.hostname)+'</a></li>':''}).join('')+'</ul></details>').join('')||'Die erste Wochenausgabe erscheint nach der redaktionellen Freigabe.'
+  list.innerHTML=issues.map(issue=>weeklyIssue(issue)).join('')||'Die erste Wochenausgabe erscheint nach der redaktionellen Freigabe.'
  }catch{
   list.innerHTML='Wochenberichte sind gerade nicht verfügbar. <button>Erneut laden</button>'
   list.querySelector('button').onclick=loadNews
  }
 }
-loadNews()
+Promise.all([initialDashboard,loadNews(),document.fonts.ready]).then(()=>{
+ const id=location.hash.slice(1)
+ if(id && id!=='top')document.getElementById(id)?.scrollIntoView()
+ highlight()
+})
 

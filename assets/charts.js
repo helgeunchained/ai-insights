@@ -132,7 +132,7 @@ function sourceCharts({vercel,signals,anthropic}){
   if(!({vercel,signals,anthropic}[key]?.rows?.length)){
    el.querySelector('.grid').textContent='Noch kein vollständiger Datensatz vorhanden.'
   }
-  const foot='<a target="_blank" rel="noopener" href="'+url+'">'+citation+' ↗</a> / '+(cc?'<a href="'+license+'">CC BY 4.0</a>':'CC BY')+' / Eigene Darstellung'
+  const foot='<a target="_blank" rel="noopener" href="'+url+'">'+citation+'</a> / '+(cc?'<a href="'+license+'">CC BY 4.0</a>':'CC BY')+' / Eigene Darstellung'
   return (label,options,fn)=>chart(label,foot,options,i=>({...fn(i),credit:[[citation],[url],[cc?license:'CC BY'],['Eigene Darstellung']]}))
  }
  function bars(sub,rows,note){
@@ -190,13 +190,13 @@ function sourceCharts({vercel,signals,anthropic}){
 }
 
 function googleCharts(records){
- section('google',7,'Google','Alphabet · Gemini')
+ section('google',7,'Google','Alphabet / Gemini')
  function add(metric,title,sub,unit,note){
   const area=metric==='mau_millions'
   const points=records.filter(r=>r.metric===metric)
   const label=r=>[r.qualifier,num(r.value,0)].filter(Boolean).join(' ')
-  const links=points.map(r=>'<a target="_blank" rel="noopener" href="'+esc(r.url)+'">'+date(r.date)+' ↗</a>').join(' · ')
-  chart(title,'Meldungen · '+links,null,()=>({
+  const links=points.map(r=>'<a target="_blank" rel="noopener" href="'+esc(r.url)+'">'+date(r.date)+'</a>').join(' / ')
+  chart(title,'Meldungen / '+links,null,()=>({
    sub,head:['Meldung','Angabe',unit],rows:points.map(r=>[date(r.date),r.qualifier||'–',r.value]),
    credit:points.map(r=>[r.date,r.url]),html:'<small>'+note+'</small>',
    option:({blue,line,ink,muted,small})=>({
@@ -238,7 +238,7 @@ function studioPanels(cards){
  const panel=document.getElementById('studio')
  panel.classList.add('source-panel')
  for(const s of cards){
-  chart(esc(s.title),esc(s.source),null,()=>({sub:[s.category,s.unit].filter(Boolean).join(' · '),...s,html:'<small>'+esc(s.description)+'</small>',option:studioOption(s)}))
+  chart(esc(s.title),esc(s.source),null,()=>({sub:[s.category,s.unit].filter(Boolean).join(' / '),...s,html:'<small>'+esc(s.description)+'</small>',option:studioOption(s)}))
   if(s.full)panel.querySelector('article:last-child').style.gridColumn='1/-1'
  }
 }

@@ -1,5 +1,7 @@
 # AI Market Insights
 
+[Änderungsverlauf und neue Grafiken](CHANGELOG.md)
+
 Interaktives deutschsprachiges Dashboard mit Apache ECharts, Datenchat, Tabellen, CSV-Export und Botnews. Es bildet ausgewählte Quellen ab. Die beiliegenden Zahlen sind synthetische Testwerte.
 
 ## Lokal starten

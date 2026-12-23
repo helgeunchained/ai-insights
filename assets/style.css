@@ -156,3 +156,5 @@ nav a{height:42px;padding:0 12px;flex-shrink:0}nav a.active,nav a:hover{backgrou
 
 
 #issues{color:var(--muted);padding-bottom:28px}#issues summary{cursor:pointer;color:var(--ink)}#issues time{margin-right:16px;color:var(--blue)}#issues p{white-space:pre-line;max-width:76ch}#issues a{text-decoration:underline}nav a[hidden]{display:none}@media(max-width:1179px){nav{overflow-x:auto}nav a{flex-shrink:0}}
+
+.brand{color:#000}.brand svg{display:block;width:118px;height:auto;margin:0}.dark .brand{color:#fff}@media(max-width:600px){.brand svg{width:98px}}

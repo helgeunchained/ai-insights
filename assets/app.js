@@ -344,7 +344,7 @@ async function loadNews(){
   const response=await fetch('/botnews')
   if(!response.ok)throw Error()
   const issues=await response.json()
-  list.innerHTML=issues.map(issue=>'<details><summary><time>'+esc(date(issue.date))+'</time>'+esc(issue.title)+'</summary><p>'+esc(issue.text)+'</p><strong>Quellen</strong><ul>'+issue.sources.map(u=>{const url=new URL(u);return url.protocol==='https:'?'<li><a rel="noreferrer" href="'+esc(url.href)+'">'+esc(url.hostname)+'</a></li>':''}).join('')+'</ul></details>').join('')||'Die erste Wochenausgabe erscheint nach der redaktionellen Freigabe.'
+  list.innerHTML=issues.map(issue=>'<details><summary><time>'+(issue.week&&issue.published?'KW '+esc(String(issue.week))+' / Veröffentlicht '+esc(date(issue.published)):esc(date(issue.date)))+'</time>'+esc(issue.title)+'</summary><p>'+esc(issue.text)+'</p><strong>Quellen</strong><ul>'+issue.sources.map(u=>{const url=new URL(u);return url.protocol==='https:'?'<li><a rel="noreferrer" href="'+esc(url.href)+'">'+esc(url.hostname)+'</a></li>':''}).join('')+'</ul></details>').join('')||'Die erste Wochenausgabe erscheint nach der redaktionellen Freigabe.'
  }catch{
   list.innerHTML='Wochenberichte sind gerade nicht verfügbar. <button>Erneut laden</button>'
   list.querySelector('button').onclick=loadNews

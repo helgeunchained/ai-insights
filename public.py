@@ -7,6 +7,8 @@ from chat import Question,answer,classify,LIMIT
 app=FastAPI(docs_url=None,redoc_url=None,openapi_url=None)
 
 def release():
+    live=Path('/news/dashboard.json')
+    if live.is_file():return json.loads(live.read_bytes())
     root=Path('/releases')
     if not (root/'current.json').exists():
         return json.loads(Path('example.json').read_bytes())

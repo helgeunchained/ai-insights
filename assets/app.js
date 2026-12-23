@@ -55,9 +55,9 @@ highlight()
 function section(id,n,title,provider){
  $('#dash').insertAdjacentHTML('beforeend','<section id="'+id+'"><h2><span>0'+n+'</span>'+title+'<small>'+(provider||(n===1?'OpenRouter':'Eurostat'))+'</small></h2><div class="grid"></div></section>')
 }
-function chart(title,source,options,make){
+function chart(title,source,options,make,target=$('#dash section:last-child .grid')){
  const box=document.createElement('article')
- $('#dash section:last-child .grid').append(box)
+ target.append(box)
  box.innerHTML='<h3>'+title+'</h3><div class="sub"></div><div class="tools">'+(options?'<select aria-label="Ansicht für '+title+'">'+options.map(x=>'<option>'+x+'</option>').join('')+'</select>':'')+'<button class="view">Tabelle</button><button class="csv" title="Daten herunterladen">CSV ↓</button></div><div class="plot"></div><div class="foot">'+source+'</div>'
  const select=box.querySelector('select'),view=box.querySelector('.view'),plot=box.querySelector('.plot')
  const heading=box.querySelector('h3'),foot=box.querySelector('.foot')
@@ -159,7 +159,7 @@ async function load(){
   const example=data.example;delete data.example
   const items=Object.values(data).filter(v=>!v.curated),ready=items.filter(v=>v.fetched).length
   $('#stamp').textContent=example?'Beispieldaten, frei erfunden':items.some(v=>v.failed)?'Abruf fehlgeschlagen – letzter verfügbarer Stand':ready<items.length?'Daten werden geladen …':'Abruf '+date(items.map(v=>v.fetched).sort().at(-1))
-  document.querySelectorAll('.plot').forEach(unmount)
+  document.querySelectorAll('#dash .plot').forEach(unmount)
   $('#dash').innerHTML='<div class="kpis"></div>'
   renderKpis(metrics,layout?.kpis,layout?.labels)
   if(last)models({...o,days:Object.fromEntries(Object.entries(o.days).filter(([d])=>d>='2025-10-01')),gaps:o.gaps?.filter(d=>d>='2025-10-01')})
@@ -409,7 +409,7 @@ async function loadNews(){
   list.querySelector('button').onclick=loadNews
  }
 }
-Promise.all([initialDashboard,loadNews(),document.fonts.ready]).then(()=>{
+Promise.all([initialDashboard,loadNews(),loadResearch(),document.fonts.ready]).then(()=>{
  const id=location.hash.slice(1)
  if(id && id!=='top')document.getElementById(id)?.scrollIntoView()
  highlight()

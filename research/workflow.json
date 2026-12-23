@@ -1,0 +1,76 @@
+{
+  "id": "InsightsMarket18",
+  "name": "AI Insights / Marktdaten prüfen und 18 Grafiken freigeben",
+  "nodes": [
+    {
+      "name": "Datenlieferung",
+      "id": "dcd25466-a6b1-4a75-9d2c-e1a16bda88b2",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "parameters": {},
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Aggregierte Messwerte lesen",
+      "id": "99224cdb-05e2-46ee-9894-6b840cc2b0db",
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1,
+      "parameters": {
+        "operation": "read",
+        "fileSelector": "/home/node/.n8n-files/insights-markets.json",
+        "options": {}
+      },
+      "position": [
+        270,
+        0
+      ]
+    },
+    {
+      "name": "Messwerte und Einheiten prüfen",
+      "id": "65065951-2f3c-4c2d-86c3-c205df63fd76",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "jsCode": "const feed=JSON.parse((await this.helpers.getBinaryDataBuffer(0,'data')).toString())\nconst groups={agenten:3,training:4,konzerne:4,usa:4,europa:3}\nconst accepted={}\nfor (const [key,count] of Object.entries(groups)){\n const cards=feed[key]\n if(!Array.isArray(cards)||cards.length!==count)throw Error(key+' count')\n accepted[key]=cards.map(({title,unit,kind,head,rows,note})=>{\n  const strings=[title,unit,note,...head]\n  if(!['bar','line','interval','log'].includes(kind)||head.length<2||head.length>4||\n     strings.some(v=>typeof v!=='string'||!v.trim()||v.length>600))throw Error(key+' labels')\n  if(!Array.isArray(rows)||rows.length<2||rows.length>300)throw Error(key+' rows')\n  for(const row of rows){\n   if(row.length!==head.length||typeof row[0]!=='string'||!row[0].length||row[0].length>200)throw Error(title+' dimensions')\n   for(const v of row.slice(1)){\n    if(v===null&&kind==='line')continue\n    if(!Number.isFinite(v)||(kind==='log'&&v<=0)||(unit==='%'&&key!=='konzerne'&&(v<0||v>100)))throw Error(title+' value')\n   }\n   if(kind==='interval'&&!(row[2]<=row[1]&&row[1]<=row[3]))throw Error(title+' range')\n  }\n  for(let i=1;i<head.length;i++)if(!rows.some(r=>Number.isFinite(r[i])))throw Error(title+' empty column')\n  return {title,unit,kind,head,rows,note}\n })\n}\nreturn [{json:{published:accepted}}]\n"
+      },
+      "position": [
+        540,
+        0
+      ]
+    }
+  ],
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "saveManualExecutions": false,
+    "saveDataSuccessExecution": "none",
+    "saveDataErrorExecution": "none"
+  },
+  "connections": {
+    "Datenlieferung": {
+      "main": [
+        [
+          {
+            "node": "Aggregierte Messwerte lesen",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Aggregierte Messwerte lesen": {
+      "main": [
+        [
+          {
+            "node": "Messwerte und Einheiten prüfen",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}

@@ -27,6 +27,11 @@ async def guard(req,call):
     r.headers['Content-Security-Policy']="default-src 'self'; style-src 'self' 'unsafe-inline'; frame-ancestors 'none'; base-uri 'none'; object-src 'none'"
     return r
 
+@app.get('/research')
+def research():
+    path=Path('/news/research.json')
+    return json.loads(path.read_bytes()) if path.is_file() else {}
+
 @app.get('/botnews')
 def news():
     path=Path('/news/botnews.json')
@@ -54,6 +59,6 @@ def ask(q:Question):
 
 @app.get('/{name:path}')
 def asset(name:str):
-    if name not in ('','inter.ttf','inter-OFL.txt','BOOTSTRAP-ICONS-LICENSE','app.js','style.css','charts.js','vendor/echarts.min.js','vendor/LICENSE.txt','vendor/NOTICE.txt'):
+    if name not in ('','inter.ttf','inter-OFL.txt','BOOTSTRAP-ICONS-LICENSE','app.js','style.css','charts.js','research.js','vendor/echarts.min.js','vendor/LICENSE.txt','vendor/NOTICE.txt'):
         raise HTTPException(404)
     return FileResponse(Path('assets')/(name or 'index.html'))

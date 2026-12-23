@@ -12,10 +12,46 @@ root.classList.toggle('dark',(localStorage.theme??(matchMedia('(prefers-color-sc
 $('#theme').onclick=()=>localStorage.theme=root.classList.toggle('dark')?'dark':'light'
 $('#quellen').addEventListener('toggle',()=>{if($('#quellen').open)$('#quellen').scrollIntoView()})
 $('.source').onclick=()=>$('#quellen').open=true
+const sideNav=$('nav')
+const destinations=[...sideNav.querySelectorAll('a[href^="#"]')]
+let pending=false
 function highlight(){
- document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('active',a.hash===(location.hash||'#top')))
+ pending=false
+ const headerBottom=$('header').getBoundingClientRect().bottom
+ const threshold=headerBottom+Math.min(140,(innerHeight-headerBottom)*.24)
+ const bottom=scrollY+innerHeight>=root.scrollHeight-2
+ let current=destinations[0],nearest=-Infinity
+ for(const link of destinations.slice(1)){
+  const section=document.getElementById(link.hash.slice(1))
+  if(link.hidden||!section||section.hidden||!section.getClientRects().length)continue
+  if(section.id==='quellen'&&!section.open)continue
+  const top=section.getBoundingClientRect().top
+  if((top<=threshold||bottom)&&top>nearest){
+   current=link
+   nearest=top
+  }
+ }
+ if(current.classList.contains('active'))return
+ for(const link of destinations){
+  link.classList.toggle('active',link===current)
+  if(link===current)link.setAttribute('aria-current','location')
+  else link.removeAttribute('aria-current')
+ }
+ // Keep the active item visible without scrolling the document or moving focus.
+ const bar=sideNav.getBoundingClientRect(),item=current.getBoundingClientRect()
+ if(item.left<bar.left||item.right>bar.right)sideNav.scrollLeft+=item.left-bar.left+(item.width-bar.width)/2
+ if(item.top<bar.top||item.bottom>bar.bottom)sideNav.scrollTop+=item.top-bar.top+(item.height-bar.height)/2
 }
-window.addEventListener('hashchange',highlight);highlight()
+function scheduleHighlight(){
+ if(pending)return
+ pending=true
+ requestAnimationFrame(highlight)
+}
+window.addEventListener('scroll',scheduleHighlight,{passive:true})
+window.addEventListener('resize',scheduleHighlight)
+window.addEventListener('pageshow',scheduleHighlight)
+new ResizeObserver(scheduleHighlight).observe($('main'))
+highlight()
 function section(id,n,title,provider){
  $('#dash').insertAdjacentHTML('beforeend','<section id="'+id+'"><h2><span>0'+n+'</span>'+title+'<small>'+(provider||(n===1?'OpenRouter':'Eurostat'))+'</small></h2><div class="grid"></div></section>')
 }

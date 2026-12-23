@@ -2,6 +2,18 @@
 
 ## 23. Dezember 2026
 
+### 18 zusätzliche Grafiken
+
+- [KI-Agenten](https://insights.abdigital.dev/#agenten) mit METR-Zeithorizonten und Unsicherheitsintervallen
+- [Modelltraining](https://insights.abdigital.dev/#training) mit Daten von Epoch AI
+- [Geschäftszahlen](https://insights.abdigital.dev/#konzerne) von Microsoft und NVIDIA aus SEC EDGAR
+- [USA](https://insights.abdigital.dev/#usa) mit Unternehmensbefragungen des US Census Bureau
+- [Europa](https://insights.abdigital.dev/#europa) zu KI-Technologien und Automatisierung bei Eurostat
+
+Die [Datenpipeline mit n8n](research/README.md) prüft neue Ausgaben vor der Veröffentlichung. Jede Grafik bietet eine Tabelle, einen CSV-Export und die Quellenangabe.
+
+### Vier zusätzliche Vergleiche
+
 Vier neue Grafiken mit Tabellenansicht, CSV-Export und direkten Links ergänzen das Dashboard.
 
 - [Unternehmen](https://insights.abdigital.dev/#wirtschaft-2) vergleicht die jährliche Veränderung der KI-Nutzung nach Beschäftigtenzahl in Deutschland und der EU-27.

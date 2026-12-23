@@ -17,6 +17,10 @@ Ein vertrauenswürdiges Verzeichnis schreibgeschützt als /releases einbinden. c
 
 Optional /news mit botnews.json schreibgeschützt einbinden. Die Datei enthält ein Array aus date (ISO-Datum), title, text und sources (Liste von HTTPS-Links). Ohne Feed bleibt die Liste leer. Der private Redaktionsprozess und der Datenabruf sind getrennt vom öffentlichen Lesedienst.
 
+## Erweiterte Marktdaten
+
+[18 weitere Grafiken, Datenquellen und n8n-Workflow](research/README.md)
+
 ## Lizenz
 
 Eigener Code der Bollmann PM GmbH unter Apache-2.0. Die Lizenz umfasst keine Rechte an fremden Daten, Logos oder Marken. Siehe NOTICE. Vor eigenem Betrieb Anbieterangaben, Datenschutzlinks, Datenquellen und Branding anpassen.

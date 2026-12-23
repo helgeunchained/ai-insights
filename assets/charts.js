@@ -24,8 +24,8 @@ function mount(plot,data,title){
   el.style.height=(opts.height||260)+'px'
   delete opts.height
   chart.resize({silent:true})
-  const tip={confine:true,renderMode:'richText',backgroundColor:bg,borderColor:line,textStyle:{color:ink,fontFamily:'Instrument',fontSize:12}}
-  chart.setOption({...opts,animation:false,color:palette,textStyle:{fontFamily:'Instrument',color:muted},tooltip:{...tip,...opts.tooltip}},true)
+  const tip={confine:true,renderMode:'richText',backgroundColor:bg,borderColor:line,textStyle:{color:ink,fontFamily:'Inter',fontSize:12}}
+  chart.setOption({...opts,animation:false,color:palette,textStyle:{fontFamily:'Inter',color:muted},tooltip:{...tip,...opts.tooltip}},true)
  }
  const observer=new ResizeObserver(()=>{if(chart.getWidth()!==el.clientWidth)draw()})
  plots.set(plot,{chart,observer,draw})
@@ -114,7 +114,7 @@ function extraCharts(o,days,source,refs){
     tooltip:{formatter:p=>p.name+'  '+pct(p.value/total*100)+'\n'+num(p.value/1e12,2)+' Bio. Tokens'},
     series:[{type:'treemap',animation:false,width:'100%',height:'100%',top:0,left:0,roam:false,nodeClick:false,breadcrumb:{show:false},visibleMin:0,sort:'desc',
      itemStyle:{borderColor:bg,borderWidth:1,gapWidth:2},
-     label:{show:true,position:'insideTopLeft',padding:3,color:'#fff',fontFamily:'Instrument',fontSize:12,lineHeight:19,formatter:p=>small&&p.value/total<0.08?'':p.name+'\n{v|'+pct(100*p.value/total)+'}',rich:{v:{color:'#fff',fontSize:small?14:18,fontWeight:550,fontFamily:'Instrument'}}},
+     label:{show:true,position:'insideTopLeft',padding:3,color:'#fff',fontFamily:'Inter',fontSize:12,lineHeight:19,formatter:p=>small&&p.value/total<0.08?'':p.name+'\n{v|'+pct(100*p.value/total)+'}',rich:{v:{color:'#fff',fontSize:small?14:18,fontWeight:550,fontFamily:'Inter'}}},
      data:parts.map(([name,value],j)=>({name,value,itemStyle:{color:colors[j]}}))}]
    })}
  })
